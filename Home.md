@@ -1,0 +1,1 @@
+Welcome to the tribal-sim wiki! I'll talk about the project and more about the development process here.
